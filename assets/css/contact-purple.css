@@ -1,0 +1,56 @@
+/* Contact Form Styles */
+.contact-form-card {
+    padding: 40px;
+}
+
+.form-control {
+    border: none;
+    border-bottom: 2px solid #e0e0e0;
+    border-radius: 0;
+    padding: 10px 0;
+    font-size: 16px;
+    background: transparent;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    outline: none;
+    box-shadow: none;
+    border-color: #00b7ff;
+}
+
+.form-control::placeholder {
+    color: #757575;
+    font-weight: 400;
+}
+
+/* Remove floating labels */
+.form-floating > label {
+    display: none;
+}
+
+/* Style input placeholder text */
+input::placeholder,
+textarea::placeholder {
+    opacity: 1;
+    color: #333;
+}
+
+/* Button styling */
+.main-button {
+    background: #ff6b81;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.main-button:hover {
+    background: #ff5268;
+    transform: translateY(-2px);
+}
+
+/* Rest of your existing styles... */
